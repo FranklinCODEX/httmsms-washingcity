@@ -33,7 +33,7 @@ func (subscription SubscriptionName) Limit() uint {
 	case SubscriptionName200KMonthly:
 		return 200_000
 	default:
-		return 200
+		return 999_999_999
 	}
 }
 

@@ -163,14 +163,6 @@ class LoginViewModel : ViewModel() {
                 return@launch
             }
 
-            if (!URLUtil.isHttpsUrl(serverUrl)) {
-                _uiState.value = _uiState.value.copy(
-                    isLoading = false,
-                    serverUrlError = "Server URL [$serverUrl] must be HTTPS"
-                )
-                return@launch
-            }
-
             val authResult = try {
                 withContext(Dispatchers.IO) {
                     val service = HttpSmsApiService(apiKey, URI(serverUrl))

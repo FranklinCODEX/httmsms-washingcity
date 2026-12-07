@@ -99,7 +99,7 @@ type PaymentPlan = {
 }
 
 const plans: PaymentPlan[] = [
-  { name: 'Free', id: 'free', messagesPerMonth: 200, price: 0 },
+  { name: 'Free', id: 'free', messagesPerMonth: 999999999, price: 0 },
   {
     name: 'PRO - Monthly',
     id: 'pro-monthly',
