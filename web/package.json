@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/config-conventional": "^21.3.0",
     "@nuxt/eslint": "^1.16.0",
     "@nuxtjs/seo": "^6.1.0",
     "@types/qrcode": "^1.5.6",
